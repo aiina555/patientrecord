@@ -1,4 +1,6 @@
+
 #include <stdio.h>
+#include <string.h>
 
 struct Patient {
     int id;
@@ -9,6 +11,7 @@ struct Patient {
 
 int main() {
     struct Patient p;
+    int searchId;
 
     printf("Enter Patient ID: ");
     scanf("%d", &p.id);
@@ -27,6 +30,18 @@ int main() {
     printf("Name: %s\n", p.name);
     printf("Age: %d\n", p.age);
     printf("Disease: %s\n", p.disease);
+
+    printf("\nEnter Patient ID to Search: ");
+    scanf("%d", &searchId);
+
+    if (searchId == p.id) {
+        printf("\nPatient Found!\n");
+        printf("Name: %s\n", p.name);
+        printf("Age: %d\n", p.age);
+        printf("Disease: %s\n", p.disease);
+    } else {
+        printf("\nPatient Not Found!\n");
+    }
 
     return 0;
 }
