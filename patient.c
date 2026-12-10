@@ -39,6 +39,21 @@ int main() {
         printf("Name: %s\n", p.name);
         printf("Age: %d\n", p.age);
         printf("Disease: %s\n", p.disease);
+
+	printf("\nEnter New Age: ");
+        scanf("%d", &p.age);
+
+        printf("Enter New Disease: ");
+        scanf("%s", p.disease);
+
+        printf("\nPatient Record Updated Successfully!\n");
+        printf("Updated Age: %d\n", p.age);
+        printf("Updated Disease: %s\n", p.disease);
+
+    } else {
+        printf("\nPatient Not Found!\n");
+    }
+
     } else {
         printf("\nPatient Not Found!\n");
     }
